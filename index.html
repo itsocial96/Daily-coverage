@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Coverage Guide</title>
+<meta name="description" content="Know what your policy covers, with one short tip a day.">
+<meta name="theme-color" content="#ffd23f">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&amp;family=Gabarito:wght@700&amp;display=swap">
+<style>
+body{margin:0;background:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+:focus-visible{outline:3px solid #2540c4;outline-offset:2px}
+a{color:#141c3f}a:hover{color:#2540c4}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; display: flex; flex-direction: column; background: #ffd23f; color: #141c3f; font-family: Figtree, system-ui, sans-serif; font-size: 17px; line-height: 1.5">
+<header style="width: 100%; max-width: 1240px; margin: 0 auto; padding: 24px 24px 0; display: flex; align-items: center; gap: 10px; font-family: Gabarito, system-ui, sans-serif; font-weight: 700; font-size: 22px"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17C2 8 8 3 16 3s14 5 14 14q-3.500-3-7 0-3.500-3-7 0-3.500-3-7 0-3.500-3-7 0z" fill="#2540c4"></path><path d="M16 16v10a3 3 0 0 0 6 0" fill="none" stroke="#141c3f" stroke-width="2.500" stroke-linecap="round"></path></svg><span>Daily Coverage Guide</span></header>
+<main style="flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 56px">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 20px">
+<h1 style="margin: 0; font-family: Gabarito, system-ui, sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 60px); line-height: 1.04; text-wrap: balance">Know what your policy covers</h1>
+<p style="margin: 0; font-size: 20px; max-width: 26em"><strong style="font-weight: 600">Today’s tip:</strong> <span id="tip"></span></p>
+<form id="signup" style="max-width: 500px; margin-top: 8px; display: flex; flex-wrap: wrap; gap: 14px">
+<label for="name" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 600">Name<input id="name" name="name" type="text" required autocomplete="name" style="width: 100%; height: 50px; padding: 0 14px; border: 2px solid #141c3f; border-radius: 10px; background: #ffffff; color: #141c3f; font: 400 17px Figtree, system-ui, sans-serif"></label>
+<label for="email" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 600">Email<input id="email" name="email" type="email" required autocomplete="email" style="width: 100%; height: 50px; padding: 0 14px; border: 2px solid #141c3f; border-radius: 10px; background: #ffffff; color: #141c3f; font: 400 17px Figtree, system-ui, sans-serif"></label>
+<button type="submit" style="flex: 1 1 100%; height: 52px; border: 0; border-radius: 10px; background: #141c3f; color: #ffffff; font: 600 17px Figtree, system-ui, sans-serif; cursor: pointer">Get daily tips by email</button>
+<div id="note" role="status" style="flex: 1 1 100%; min-height: 28px; font-size: 18px; font-weight: 600"></div>
+</form>
+</div>
+<div style="flex: 1 1 320px"><svg viewBox="0 0 640 540" role="img" aria-label="A large blue umbrella sheltering a house and a car from the rain" style="display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto">
+<g stroke="#2540c4" stroke-width="5" stroke-linecap="round"><path d="M44 40l-12 34M110 14l-12 34M22 150l-12 34M196 6l-8 24M474 4l-10 28M560 26l-12 34M622 70l-12 34M628 190l-12 34M18 290l-12 34M634 320l-12 34M20 400l-12 34M626 430l-12 34"></path></g>
+<path d="M0 540C24 490 100 474 190 472S400 476 480 474 620 490 640 540z" fill="#f0a900"></path>
+<ellipse cx="190" cy="486" rx="130" ry="11" fill="#c98a00"></ellipse><ellipse cx="468" cy="488" rx="116" ry="10" fill="#c98a00"></ellipse>
+<path d="M98 372h170v114H98z" fill="#ffffff"></path><path d="M222 372h46v114h-46z" fill="#dfe4fb"></path>
+<path d="M80 380l103-72 103 72z" fill="#e2452c"></path><path d="M183 308l103 72h-52z" fill="#b83220"></path>
+<path d="M118 398h38v36h-38z" fill="#8fc6f5"></path><path d="M137 398v36M118 416h38" stroke="#fff" stroke-width="4"></path><path d="M174 414h36v72h-36z" fill="#141c3f"></path><circle cx="203" cy="452" r="3" fill="#ffd23f"></circle>
+<path d="M372 462c-4-26 6-36 34-40l26-32c6-8 12-10 22-10h50c12 0 18 4 24 12l22 30c18 4 24 14 22 40z" fill="#e2452c"></path>
+<path d="M372 462c-1-8-1-14 1-20h198c2 6 2 12 1 20z" fill="#b83220"></path>
+<path d="M424 420l20-24c3-4 6-5 11-5h21v29zM486 391h17c6 0 10 2 13 6l16 23h-46z" fill="#c9e6fb"></path>
+<circle cx="416" cy="464" r="23" fill="#141c3f"></circle><circle cx="416" cy="464" r="9" fill="#fff"></circle><circle cx="528" cy="464" r="23" fill="#141c3f"></circle><circle cx="528" cy="464" r="9" fill="#fff"></circle>
+<path d="M320 60V470a24 24 0 0 0 48 0" transform="translate(0 8)" fill="none" stroke="#141c3f" stroke-width="12" stroke-linecap="round"></path>
+<path d="M320 34v30" stroke="#141c3f" stroke-width="10" stroke-linecap="round"></path>
+<path d="M40 300C40 140 160 56 320 56S600 140 600 300Q553 262 507 300 460 262 413 300 367 262 320 300 273 262 227 300 180 262 133 300 87 262 40 300z" fill="#2540c4"></path>
+<path d="M320 56C230 80 150 180 133 300Q87 262 40 300C40 140 160 56 320 56z" fill="#4766ee"></path>
+<path d="M320 56C280 90 235 180 227 300Q273 262 320 300z" fill="#4766ee"></path>
+<path d="M320 56C360 90 405 180 413 300Q460 262 507 300C490 180 410 80 320 56z" fill="#1a2f9c"></path>
+</svg></div>
+</main>
+<footer style="width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px 24px; font-size: 15px">General information only, not financial advice.</footer>
+</div>
+<script>
+const tips = [
+      'before you renew, compare this year’s limits and exclusions with last year’s.',
+      'check your health policy for waiting periods before you plan any treatment.',
+      'third-party car cover doesn’t pay to repair your own car.',
+      'insure your home for what it would cost to rebuild, not its market price.',
+      'term life cover pays out only if you die within the years you choose.',
+      'buy travel cover when you book, not the day you leave.',
+      'after any damage, take photos before you move or repair anything.'
+    ];
+document.getElementById('tip').textContent = tips[new Date().getDay()];
+document.getElementById('signup').addEventListener('submit', (e) => {
+  e.preventDefault();
+  // TODO: send the name and email to your form service here. Nothing is saved yet.
+  e.target.reset();
+  document.getElementById('note').textContent = 'Success! Thanks for signing up.';
+});
+</script>
+</body>
+</html>
